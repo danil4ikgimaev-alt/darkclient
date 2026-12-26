@@ -1,0 +1,38 @@
+name: DarkClient Build
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Скачать исходники
+        uses: actions/checkout@v4
+
+      - name: Установить Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Установить Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.14'
+
+      - name: Собрать проект
+        run: gradle build
+
+      - name: Сохранить JAR
+        uses: actions/upload-artifact@v4
+        with:
+          name: DarkClient
+          path: build/libs/*.jar
