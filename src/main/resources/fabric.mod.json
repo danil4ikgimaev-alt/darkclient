@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "darkclient",
+  "version": "1.0.0",
+  "name": "DarkClient",
+  "description": "Dark purple Minecraft client",
+  "authors": ["DarkClient"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.darkclient.DarkClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
