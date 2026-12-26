@@ -22,8 +22,7 @@ public class DarkClientScreen extends Screen {
             int mouseY,
             float delta
     ) {
-        this.renderBackground(context, mouseX, mouseY, delta);
-
+      
         int centerX = width / 2;
         int centerY = height / 2;
 
