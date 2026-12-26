@@ -16,7 +16,7 @@ public class KeybindManager {
                 new KeyBinding(
                         "key.darkclient.opengui",
                         InputUtil.Type.KEYSYM,
-                        GLFW.GLFW_KEY_RIGHT_SHIFT,
+                        GLFW.GLFW_KEY_7,
                         KeyBinding.Category.MISC
                 )
         );
